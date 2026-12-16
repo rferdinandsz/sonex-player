@@ -1,0 +1,19 @@
+{
+  "name": "sonex-player",
+  "version": "0.9.0-beta.1",
+  "private": true,
+  "license": "MIT",
+  "description": "SoneX — Cross-platform music platform powered by NetchX (Desktop via Electron + Android/Web via Capacitor)",
+  "scripts": {
+    "dev:desktop": "pnpm --filter @player/desktop dev",
+    "dev:web": "pnpm --filter @player/mobile dev",
+    "dev:server": "pnpm --filter @player/server dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @player/core test"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

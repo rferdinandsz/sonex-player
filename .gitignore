@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-electron
+release
+.vite
+.data
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite
+*.tsbuildinfo
+.DS_Store
+apps/mobile/android
+apps/mobile/dist

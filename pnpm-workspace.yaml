@@ -1,0 +1,14 @@
+packages:
+  - "packages/*"
+  - "apps/*"
+
+allowBuilds:
+  '@firebase/util': false
+  electron: true
+  electron-winstaller: false
+  esbuild: true
+  ffmpeg-static: true
+  protobufjs: false
+
+minimumReleaseAgeExclude:
+  - music-metadata@13.5.1
